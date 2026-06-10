@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Crónica del Phosphoros</title>
+    <style>
+        :root {
+            --fondo-principal: #050505;
+            --fondo-secundario: #111418;
+            --color-texto: #e0e0e0;
+            --neon-cian: #00f3ff;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: var(--fondo-principal);
+            color: var(--color-texto);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 1px solid var(--neon-cian);
+            background: radial-gradient(circle, var(--fondo-secundario) 0%, var(--fondo-principal) 100%);
+        }
+
+        header h1 {
+            color: var(--neon-cian);
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .item-galeria img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #333;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>La Crónica del Phosphoros</h1>
+        <p>[ ARCHIVO CLASIFICADO: LA BÓVEDA DE LO BORRADO ]</p>
+    </header>
+
+    <main class="galeria">
+        <div class="item-galeria">
+            <img src="1.png" alt="Obra 1">
+        </div>
+        <div class="item-galeria">
+            <img src="2.png" alt="Obra 2">
+        </div>
+        <div class="item-galeria">
+            <img src="3.png" alt="Obra 3">
+        </div>
+        <div class="item-galeria">
+            <img src="4.png" alt="Obra 4">
+        </div>
+    </main>        <div class="item-galeria">
+            <img src="5.png" alt="Obra 5">
+        </div>
+        <div class="item-galeria">
+            <img src="6.png" alt="Obra 6">
+        </div>
+        <div class="item-galeria">
+            <img src="7.png" alt="Obra 7">
+        </div>
+        <div class="item-galeria">
+            <img src="8.png" alt="Obra 8">
+        </div>
+        <div class="item-galeria">
+            <img src="9.png" alt="Obra 9">
+        </div>
+        <div class="item-galeria">
+            <img src="10.png" alt="Obra 10">
+        </div>
+
+
+</body>
+</html>
